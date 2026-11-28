@@ -1,0 +1,12 @@
+# The single-conflict chromatic number of K(4,n)
+
+**Primary source:** [original statement](https://arxiv.org/html/2509.13913v1#S3).
+
+**Scope:** Section 3: settles the open K(4,n) range n=5..18, with transition 3→4 at 17; credit previously known small/large values including transition 4→5 at 256.
+
+**Replay:** [080-verify-conflicts.py](../replay/080-verify-conflicts.py). Code blocks below are kept with their original proofs; see the proof for dependencies and arguments.
+
+Original: https://arxiv.org/html/2509.13913v1#S3 after Corollary 3.4 names n=5..18 unknown (also author thesis §6.3). We settle all of them: χ_sc(K(4,n))=3 for 4≤n≤16, 4 for 17≤n≤255, 5 for n≥256 (later parts already known). This was not a claim that 19 was minimal, but the unknown range. Exact-title and citation screens as of Nov 28 found no earlier answer; author Jan 2026 followup addresses uniform hypergraphs.
+Proof with left x∈{0,1,2}^4. Each right vertex with ordered edge conflicts (a_i,b_i) can fail to be colorable from the three right colors only if the b_i include all three values. Exactly one b repeats at two positions s, and the other two positions T must match their a_i. At least one of the two positions s must additionally match a_i. There are exactly 5 such words (3×3 minus 2×2); hence 16 vertices can block at most 80 out of 81 words. An unblocked word extends independently to every right vertex. Conversely the following 17 rows block every word; i,j index from 0; assign right conflict color 0 at i,j, then right colors 1,2 in increasing order at the other positions; the four digits are a_0 through a_3:
+01 0000; 01 0001; 01 0110; 01 0111; 12 1220; 12 1221; 12 2220; 12 2221; 13 2012; 13 2102; 13 2122; 23 0022; 23 0122; 23 0222; 23 1012; 23 1102; 23 1222.
+Independent direct 81-word replay (for each actual edge assignment evaluate the set of blocked right colors): 77 words blocked on precisely one right vertex, 4 on exactly two. The linked check independently enumerates all 81 words. Cover found with anchored binary MILP, search not used in proof. For lower χ≥3 at n≥4, K(2,4) already fails 2 colors: allocate one right vertex to each of the four left assignments and forbid both right colors there. For χ≤4 at n≤255, a right vertex blocks at most one of the 4^4 four-color words, so at least one extends. At n=256 assign one right for every 4-color word to block all, and five colors universally suffice by any left assignment and degree four. Monotonicity by extending assignments supplies larger n.

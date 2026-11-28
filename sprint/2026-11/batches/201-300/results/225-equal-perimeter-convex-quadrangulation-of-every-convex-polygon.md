@@ -1,0 +1,37 @@
+# Equal-perimeter convex quadrangulation of every convex polygon
+
+**Source:** [Original problem](https://mathoverflow.net/questions/428530/partitioning-convex-polygons-into-quadrilaterals-of-equal-area-and-perimeter).
+
+**Solved, in fact for every sufficiently small prescribed common perimeter.** Target is the perimeter-only variant explicitly posed in the note and author comment on [Nandakumar, MathOverflow 428530 (August 2022)](https://mathoverflow.net/questions/428530/partitioning-convex-polygons-into-quadrilaterals-of-equal-area-and-perimeter). Here a proper convex quadrilateral has four distinct extreme vertices and interior angles strictly below π. Partitions may have T-junctions. The claim is not about prescribed tile count, simultaneous equal area, or a conforming mesh.
+
+## 1. A three-quadrilateral seed for every triangle
+
+Let T be a nondegenerate triangle and let M_i be the midpoint of its side with length 2w_i, for i=1,2,3. The medial triangle M has side opposite M_i of length w_i. For z in M put g_i(z)=w_i+|z−M_i|.
+
+For z in the relative interior of the opposite edge [M_j,M_k], the strict triangle inequality gives |z−M_i|>|M_j−M_i|−|z−M_j|=w_k−|z−M_j|. Since w_i−|z−M_j|=|z−M_k|, this proves g_i(z)>g_k(z). Interchanging j,k also gives g_i(z)>g_j(z). At the endpoint M_j one has g_i(M_j)=w_i+w_k>w_j=g_j(M_j) by the strict triangle inequality in the medial triangle, and at M_k one has g_i(M_k)=w_i+w_j>w_k=g_k(M_k). Consequently i is never a minimizing index anywhere on its opposite edge.
+
+Triangulate M into successively finer small triangles and color every mesh vertex by an index minimizing g_i there, using any tie rule. The opposite-edge exclusion is exactly the Sperner boundary rule, so every mesh has a small triangle with all three colors. Taking a convergent subsequence and using mesh size tending to zero and continuity gives a point O at which all three g_i tie for minimum. The exclusion on each boundary edge makes O strictly interior to M.
+
+Connect O to the three M_i. The corner at each vertex of T is bounded by the two adjacent half-side segments and the two spokes. It is a proper convex quadrilateral: O is strictly across the chord between the adjacent midpoints from that corner, while O is inside both incident side half-planes of T. Equivalently each of the four successive turns is strict in the same direction. The three such cells partition T. Each perimeter is the sum of the two adjacent g_i(O), and hence all three are equal.
+
+## 2. A nontrivial open interval of attainable common perimeters
+
+Keep O fixed. Reindex the vertices cyclically as V_i and take the split point X_i(s_i) on the edge from V_i to V_(i+1), at distance s_i from V_i; let its edge length be ℓ_i. The initial s_i0=ℓ_i/2. Small independent changes preserve proper convexity and the fan partition. Write d_i(s_i)=|O−X_i(s_i)|. The corner perimeter at V_i is
+F_i(s)=s_i + ℓ_(i−1)−s_(i−1) + d_i(s_i)+d_(i−1)(s_(i−1)).
+Because O is strictly off each edge line, |d_i'|<1 and d_i''>0 (distance to a moving point on a line is the square root of a strictly positive constant plus a square).
+
+The i-th column of J=F'(s₀) has positive entry 1+d_i' in row i, negative entry −1+d_i' in row i+1, and zero elsewhere. Thus any nonzero real left null vector λ of J has all coordinates of strictly the same sign: λ_i(1+d_i')=λ_(i+1)(1−d_i') for every i. In particular no nonzero left null vector has coordinate sum zero. Let D(y)=(y₁−y₃,y₂−y₃). It follows DJ has rank 2 (otherwise a nonzero vector in the row space of D would be in the left kernel of J), and the implicit function theorem gives a local one-dimensional smooth curve of points with equal perimeters.
+
+If J is invertible, the inverse function theorem gives all equal targets in a small interval about the initial common perimeter. If J is singular, choose a strictly positive λ in its left kernel. The function λ·F is affine plus Σ_i(λ_i+λ_(i+1))d_i(s_i); it is strictly convex and stationary at s₀. Thus at every other point of the local equalization curve, λ·F is greater than at s₀, so the common perimeter is greater too. In either case continuity gives a nonempty open interval (a,b), with 0<a<b, of attainable common perimeters on T.
+
+## 3. Refinement and arbitrary polygon
+
+For every positive integer k, draw the usual triangular grid by dividing each side into k equal intervals and drawing lines parallel to the sides. This partitions T into k² triangles congruent to T scaled by 1/k, with rotations or reflections allowed. Apply scaled copies of the preceding construction in each. Therefore every L in (a/k,b/k) is attainable by a tiling of T into 3k² proper convex quadrilaterals. If 0<L<b−a, the interval (a/L,b/L) has length greater than 1 and contains an integer k, so every sufficiently small positive L is attainable.
+
+Finally triangulate the original convex polygon (discard redundant boundary vertices, if any) into finitely many nondegenerate triangles. Pick one L below the positive thresholds of all the triangles. Tile each triangle as above. This yields finitely many proper convex quadrilaterals, all of perimeter L. The subdivisions need not match on either side of an old triangle edge, which produces only the allowed T-junctions.
+
+## Priority and exact scope
+
+The original MathOverflow post has one answer, for area only; the author explicitly notes in the comment that the other variants remain. Exact phrase, title and construction searches found no earlier all-polygon equal-perimeter proper-quadrilateral statement. [Akopyan–Avvakumov–Karasev, arXiv:1804.03057](https://arxiv.org/abs/1804.03057) proves equal area and perimeter for arbitrary convex cells with no prescribed four-sided requirement; not this. [Incongruent equipartitions of the plane into quadrangles, arXiv:2004.01034](https://arxiv.org/abs/2004.01034) treats a tiling of the whole plane, not prescribed bounded convex polygon. [Dalcín's 2024 Equalizers of Triangles and Isometries](https://www.heldermann-verlag.de/jgg/jgg28/j28h2dalc.pdf) uses a bent separator in Fig. 1; its two pieces are not both proper convex quadrilaterals (if the separator bends, one piece has reflex turn; if straight, the extra point is not an extreme corner). The paper's straight equalizers likewise don't give two proper quads in a triangle. No public posting performed.
+
+Two exact follow-ups were checked. [Nandakumar, MO 429352](https://mathoverflow.net/questions/429352/partitioning-convex-n-gons-into-least-number-of-equal-area-convex-quadrilaterals) is unanswered and asks for the minimum tile count, also suggesting an equal-perimeter variant; the present proof makes no minimum-count claim. [Nandakumar, MO 507637](https://mathoverflow.net/questions/507637/cutting-triangles-into-convex-quadrilaterals-with-equal-perimeter), asks for a prescribed number of proper quadrilaterals in a triangle. Matt F. proposed all n≥3 but the displayed answer explicitly opens with a counterexample to its own n=3 circumcenter step, on which the larger-n steps depend. Wlod AA's displayed answer states an intention to show n=3, but contains only its auxiliary balanced-circle-function theorem and not the advertised geometric application. These are credited as nearby prior attempts; neither displays the common-perimeter interval nor the synchronization across arbitrary polygons proved here. This note does not claim the stronger exact prescribed tile counts in that triangle thread.

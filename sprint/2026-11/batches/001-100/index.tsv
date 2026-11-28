@@ -1,0 +1,99 @@
+ordinal	title	primary URL	file	status
+001	Cycle polynomials of chordal graphs need not be real rooted	https://arxiv.org/html/2602.02046	results/001-chordal-cycle-polynomial.md	verified
+002	Greedy burning of combs can be suboptimal	https://arxiv.org/html/2603.00304v1	results/002-greedy-comb.md	verified
+003	Common denominators for twin Bulgarian solitaire necklaces	https://ajc.maths.uq.edu.au/pdf/93/ajc_v93_p224.pdf	results/003-bulgarian-twin-denominators.md	verified
+004	Classification of two-prime Δ-primitive integers	https://arxiv.org/html/2605.25264	results/004-two-prime-delta.md	verified
+005	Determinant factorization for R-disjoint graphs	https://arxiv.org/html/2603.09797v1#S5	results/005-r-disjoint-determinant.md	verified
+006	Exact closed-richness constant of the Fibonacci word	https://arxiv.org/html/2605.19535#S5	results/006-fibonacci-closed-rich.md	verified
+007	Outerplanar deletion thresholds for completely independent spanning trees	https://arxiv.org/html/2606.12827#S6	results/007-outerplanar-no-cist.md	verified
+008	Exact induced-P₆ planar Turán numbers	https://arxiv.org/html/2604.25829v1#S5	results/008-induced-p6-planar-turan.md	verified
+009	Three-layer counterexample for completely independent spanning trees	https://arxiv.org/html/2606.12827#S6	results/009-araki-cist-3.md	verified
+010	Balanced Turán graphs maximize the augmented Sombor index	https://arxiv.org/html/2606.26509#S4	results/010-sombor-turan.md	verified
+011	Exact prefixes of residual continued fractions	https://arxiv.org/html/2607.04077v1#S4.SS2	results/011-feldman-residual-cf.md	verified
+012	The chromatic noncommutative symmetric function reconstructs oriented paths	https://arxiv.org/html/2606.03436v3#S4.SS3	results/012-oriented-path-cnsf.md	verified
+013	Exact Rule 115 periods for the even alternating family	https://arxiv.org/html/2606.13159#S6.SS3	results/013-rule115-even.md	verified
+014	Exact Rule 115 periods for the odd alternating family	https://arxiv.org/html/2606.13159#S6.SS3	results/014-rule115-even.md	verified-bundled-with-013
+015	Exact pointwise minima for closed factors in the Fibonacci word	https://arxiv.org/html/2605.19535#S5	results/015-fibonacci-exact-minima.md	verified
+016	Correct forward-stability offset for Boolean permutations	https://arxiv.org/html/2604.02964#S7	results/016-boolean-forward-stability.md	verified
+017	Sharp forward-stability asymptotics for cograssmannian permutations	https://arxiv.org/html/2604.02964#S7	results/017-cogr-forward-stability.md	verified
+018	Counterexample to the Catalan forward-stability constant	https://arxiv.org/html/2604.02964#S7	results/018-catalan-forward-stability-disproof.md	verified
+019	Failure of the Jacobi reversal conjecture over the complex principal stratum	https://arxiv.org/html/2605.14817v2#S7.SS2	results/019-jacobi-reversal.md	verified
+020	Large noncentred families of permutations with a fixed cycle count	https://arxiv.org/html/2608.20248#S7	results/020-cycles-hilton-milner.md	verified
+021	A homology vanishing bound for avalanche complexes of binary paths	https://arxiv.org/html/2606.26786v2#S3.SS1	results/021-avalanche-path-dimension.md	verified
+022	Linear-time star coloring for split graphs with fixed palette	https://arxiv.org/html/2606.25168#S3	results/022-split-star-coloring.md	verified
+023	Even ranks in CRIM	https://arxiv.org/html/2606.16828	results/023-crim-stacking.md	verified
+024	Thick-hook melding in CRIM	https://arxiv.org/html/2606.16828#S5.SS1	results/024-crim-meld-and-parity.md	verified
+025	Stacking in CRIM	https://arxiv.org/html/2606.16828	results/025-crim-stacking.md	verified-bundled-with-023
+026	Parity on self-conjugate CRIM positions	https://arxiv.org/html/2606.16828#S5.SS1	results/026-crim-meld-and-parity.md	verified-bundled-with-024
+027	The odd-order triangle-free 1-planar extremum	https://arxiv.org/html/2604.21589v2#S8	results/027-odd-triangle-free-1planarity.md	verified
+028	Two EA classes of permutation trinomials over F_(p²)	https://arxiv.org/html/2606.08809v1#S5	results/028-trinomial-ea-classes.md	verified
+029	All gcd-normalized values of the Vieta expression	https://arxiv.org/html/2605.19083#S4.SS1	results/029-vieta-gcd-values.md	verified
+030	Collapsibility of nonempty ample prism complexes	https://arxiv.org/html/2607.04014v1#S9	results/030-ample-prism-collapse.md	verified
+031	Positivity and no gaps in mirror Markov polynomials	https://arxiv.org/html/2602.14802#S6	results/031-mirror-markov-positivity.md	verified
+032	Complete Betti support for Andrásfai edge ideals	https://arxiv.org/html/2605.11320#S8	results/032-andrasfai-betti-support.md	verified
+033	Sharp forward-stability asymptotics for fireworks permutations	https://arxiv.org/html/2604.02964#S7	results/033-fireworks-forward-stability.md	verified
+034	Huffman topologies maximize simultaneous phylogenetic histories	https://arxiv.org/html/2602.07426#S7	results/034-simultaneous-phylogenetic-histories.md	verified
+035	The bull is a counterexample to an induced planar Turán converse	https://arxiv.org/html/2604.25829#S1	results/035-induced-planar-bull-converse.md	verified
+036	Four-electron CCD complete intersections through twelve orbitals	https://arxiv.org/html/2602.16580v2#S2.SS3	results/036-ccd-complete-intersection.md	verified
+037	Induced-gem-free planar graphs can exceed the conjectured density	https://arxiv.org/html/2604.25829#S5	results/037-induced-planar-fan-five.md	verified
+038	The exact generic CCD multidegree	https://arxiv.org/html/2602.16580v2#S4	results/038-ccd-exact-degree.md	verified
+039	The exact four-electron coupled-cluster degree	https://arxiv.org/html/2602.16580v2#S4	results/039-ccd-exact-degree.md	verified-bundled-with-038
+040	Necessity of the divisor-sum progression conditions	https://arxiv.org/html/2604.25394#S5	results/040-divisor-sum-progression-necessity.md	verified
+041	The determinant of a free extending-spline basis	https://arxiv.org/html/2602.04440	results/041-extending-spline-determinant.md	verified
+042	A grounded spanning-tree formula for the extending-spline invariant	https://arxiv.org/html/2602.04440	results/042-extending-spline-determinant.md	verified-bundled-with-041
+043	The finite limiting forward-stability defect of covexillary permutations	https://arxiv.org/html/2604.02964v2#S7	results/043-covexillary-forward-stability.md	verified
+044	Exact separation of the Eigen-CG and BH cones	https://arxiv.org/html/2604.00932#S3.SS2	results/044-eigen-cg-bh-equivalence.md	verified
+045	A maximal-rank solvable Lie algebra with unexpectedly small second cohomology	https://arxiv.org/html/2602.09200#S5	results/045-solvable-lie-maximal-rank-cohomology.md	verified
+046	The corrected common branch invariant for mirror Markov polynomials	https://arxiv.org/html/2602.14802#S6	results/046-mirror-markov-branch-invariant.md	verified
+047	Rationality of stable single-row isotypic Hilbert series	https://arxiv.org/html/2606.18895v2#S5.SS5	results/047-isotypic-hilbert-rationality.md	verified
+048	A counterexample to the multirow principal Hilbert formula	https://arxiv.org/html/2606.18895v2#S5.SS5	results/048-multirow-isotypic-hilbert.md	verified
+049	Recovering a mirror Markov node from its q-polynomial	https://arxiv.org/html/2602.14802#S6	results/049-mirror-markov-q-uniqueness.md	verified
+050	The sharp asymptotic minimax constant for inexactly smooth convex optimization	https://arxiv.org/html/2606.01505v2#S4.SS3	results/050-inexact-smooth-minimax-constant.md	verified
+051	Regular zero arrows in skew RSK components	https://arxiv.org/html/2606.17525#S5.SS6	results/051-skew-rsk-regular-zero-arrow.md	verified
+052	Sharp forward stability of 321-avoiding permutations	https://arxiv.org/html/2604.02964v2#S7.SS2	results/052-321-avoiding-forward-stability.md	verified
+053	Bounded forward-stability defect for vexillary permutations	https://arxiv.org/html/2604.02964v2#S7.SS2	results/053-vexillary-forward-stability.md	verified
+054	Counting Stirling permutations with a prescribed lucky index set	https://arxiv.org/html/2410.08057	results/054-stirling-lucky-set-enumeration.md	verified
+055	The corrected Levi-spherical forward-stability slope	https://arxiv.org/html/2604.02964v2#S7.SS2	results/055-levi-spherical-forward-stability.md	verified
+056	Exact forward-stability slope of smooth permutations	https://arxiv.org/html/2604.02964v2#S7.SS2	results/056-smooth-permutation-forward-stability.md	verified
+057	Exact extremal structure of noncentred fixed-cycle permutation families	https://arxiv.org/html/2608.20248#S7	results/057-fixed-cycle-hilton-milner-characterization.md	verified
+058	Duplicate proof of the fixed-cycle noncentred-family counterexample at serial 20	https://arxiv.org/html/2608.20248#S7	results/058-fixed-cycle-hilton-milner-sharp-bound.md	alias-of-020
+059	An isolated reduced bumpless pipe dream under physical 2-by-2 flips	https://arxiv.org/html/2603.20104v1#S4.SS2	results/059-bumpless-local-connectivity.md	verified
+061	A non-real-rooted non-nesting rook polynomial on a skew Ferrers board	https://kth.diva-portal.org/smash/get/diva2%3A1958137/FULLTEXT01.pdf	results/061-skew-rook-real-rootedness.md	verified
+062	Exactly five graph patterns can be recognized from the host adjacency spectrum	https://digitalcommons.uri.edu/oa_diss/1678/	results/062-spectral-recognizability-induced-subgraphs.md	verified
+063	Local eventual onto-ness for the conjugate diameter-five rules A and B	https://arxiv.org/html/2610.33131v2#A2	results/063-diameter-five-leo-rules.md	verified
+064	Local eventual onto-ness for the diameter-five rule C	https://arxiv.org/html/2610.33131v2#A2	results/064-diameter-five-leo-rules.md	verified-bundled-with-063
+065	Outerplanar graphs beating the conjectured third adjacency eigenvalue	https://arxiv.org/html/2309.08548	results/065-kth-outerplanar-fan-eigenvalue.md	verified
+066	When all four proper total domination parameters agree	https://shahindp.com/Contrib_Math/v10/CM24_v10_pp40-47.pdf	results/066-proper-total-domination-diagonal.md	verified
+067	A six-class counterexample to the second-top normalized spectral gap	https://arxiv.org/html/2408.15476v3#S4	results/067-spectral-gap-second-top.md	verified
+069	Rational piecewise-affine ordered tiling thresholds	https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/diractype-results-for-tilings-and-coverings-in-ordered-graphs/D300ECFD1BECC447157FC1745498B0BE	results/069-ordered-tiling-piecewise-linear.md	verified
+070	Ascending decomposition into stars plus matchings can fail	https://www.sciencedirect.com/science/article/pii/S009589562500005X/pdf	results/070-ascending-star-plus-matching.md	verified
+071	Clique, ordinary, and list chromatic numbers coincide for sparse random graph powers	https://doi.org/10.1184/R1/30776093	results/071-random-graph-power-list-coloring.md	verified
+072	An unbounded ordered-tiling deficit at the exact degree threshold	https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/diractype-results-for-tilings-and-coverings-in-ordered-graphs/D300ECFD1BECC447157FC1745498B0BE	results/072-ordered-tiling-constant-uncovered.md	verified
+073	The conjectured weighted Turán bound fails for partially directed hypergraphs	https://arxiv.org/html/2209.04894v2#S2	results/073-partially-directed-hypergraph-optimal-turan.md	verified
+074	Five colors suffice and are necessary for the monochromatic fourth-moment threshold	https://arxiv.org/html/2205.04285v2#S1.SS1	results/074-monochromatic-fourth-moment-threshold.md	verified
+075	Computing the coarsest polynomial chambers of marked order polytopes	https://arxiv.org/pdf/1206.4066#page=6	results/075-marked-poset-polynomial-chambers.md	verified
+076	Exact individual marking-coordinate degrees in marked order-polynomial pieces	https://arxiv.org/pdf/1206.4066	results/076-marked-poset-original-coordinate-degree.md	verified
+077	An acyclic structurally submodular system not induced by a submodular order	https://ediss.sub.uni-hamburg.de/bitstream/ediss/9229/1/Dissertation_Christian_Elbracht.pdf	results/077-acyclic-lattice-submodular-realization.md	verified
+078	A regular profile without an unweighted decider for a weighted separation order	https://www.math.uni-hamburg.de/spag/dm/papers/Dissertation_Christian_Elbracht.pdf	results/078-profile-unweighted-decider.md	verified
+079	A multi-edge random graph process with early diverging susceptibility	https://arxiv.org/html/1204.5068	results/079-achlioptas-sharp-susceptibility-threshold.md	verified
+080	The single-conflict chromatic number of K(4,n)	https://arxiv.org/html/2509.13913v1#S3	results/080-single-conflict-K4n.md	verified
+081	An unbounded additive gap between adaptable and separation choosability	https://arxiv.org/html/2509.13913v1#S2.SS0.SSS2	results/081-adaptable-separation-gap.md	verified
+082	The exact random single-conflict threshold in dense uniform hypergraphs	https://arxiv.org/html/2601.06990v1#S3	results/082-random-hypergraph-single-conflict-threshold.md	verified
+083	Unbounded adaptable versus separation choosability gaps in uniform hypergraphs	https://arxiv.org/html/2601.06990v1#S2	results/083-hypergraph-adaptable-separation-gap.md	verified
+084	Uniform hypergraphs separating degeneracy from five coloring invariants	https://arxiv.org/html/2601.06990v1#S2	results/084-hypergraph-invariants-degeneracy-gap.md	verified
+085	A planar graph realizing the single-conflict triple (3,3,4)	https://arxiv.org/html/2509.13913v1#S4	results/085-planar-conflict-triple.md	verified
+086	Large average degree does not force large separation choosability in linear hypergraphs	https://arxiv.org/html/2601.06990v1#S2	results/086-linear-hypergraph-choice-degree.md	verified
+087	Induced grid square-outline coverage is NP-complete	https://cccg-wads-2025.eecs.yorku.ca/CCCG_2025_Open_Problems.pdf	results/087-unit-grid-c8-cover-complexity.md	verified
+088	A counterexample to the general isolation-game bound	https://arxiv.org/html/2409.14180	results/088-general-isolation-game.md	verified
+089	Weighted bicolored segment rounding can require a logarithmic loss	https://cccg-wads-2025.eecs.yorku.ca/CCCG_2025_Open_Problems.pdf	results/089-bicolored-segment-rounding.md	verified
+090	No bounded family of pairwise disjoint convex curves supports all planar graphs	https://cccg-wads-2025.eecs.yorku.ca/CCCG_2025_Open_Problems.pdf	results/090-planar-disjoint-convex-curves.md	verified
+091	Exact two-eigenvalue classification at the sparse complement boundary	https://doi.org/10.13001/ela.2026.9443	results/091-sparse-complement-boundary-two-eigenvalues.md	verified
+092	Exact strong spectral optima of tree complements	https://arxiv.org/html/1807.06436#S5	results/092-tree-complement-strong-spectral-optima.md	verified
+093	An unbounded vertex-Boolean versus geometric inflection gap	https://arxiv.org/html/2605.27471v1#S14	results/093-plane-shadow-inflection-gap.md	verified
+094	A bijection at the level of two-stack machine operations	https://arxiv.org/html/2602.16355v4#S5	results/094-vatter-stack-operation-bijection.md	verified
+095	Sharp growth scale of the hypercube edge multiset dimension	https://arxiv.org/html/2608.09983v1#S10	results/095-hypercube-edge-multiset-growth.md	verified
+096	A single guarded symmetric arity suffices for the pp-permutation criterion	https://arxiv.org/html/2606.03930v2#S6.SS5	results/096-guarded-symmetric-pp-permutation.md	verified
+097	An exact algebraic construction for the discrete planar logarithmic Minkowski problem	https://cccg-wads-2025.eecs.yorku.ca/CCCG_2025_Open_Problems.pdf	results/097-discrete-planar-log-minkowski.md	verified
+098	A uniform analytic replacement for the finite hypercube forest search	https://arxiv.org/html/2608.09983v1#S10	results/098-hypercube-edge-multiset-uniform-forest.md	verified
+099	Disjoint critical diameter sets in higher dimension	https://arxiv.org/html/2611.05631v1#S5	results/099-diameter-critical-intersection.md	verified
+100	Paths uniquely maximize the directional hitting-time index among trees	https://www.mdpi.com/2227-7390/14/14/2525	results/100-tree-maximal-hitting-time-index.md	verified

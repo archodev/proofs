@@ -1,0 +1,22 @@
+# Distinct prime factors in a positive real Lucas sequence (MO504604-B)
+
+**Exact target:** John C, [Is the number of irreducible factors at least τ(n)−2?](https://mathoverflow.net/questions/504604/is-the-number-of-irreducible-factors-at-least-taun-2), December 3–4, 2025, Conjecture B. For coprime positive integers A,B other than (1,1), write U₀=0, U₁=1, U_n=A U_{n−1}+B U_{n−2}. The claim is ω(U_n)≥τ(n)−2 for every positive n, counting distinct prime factors, not multiplicity. **True in this full positive scope.** The original writes A,B∈N; if one permits zero in that notation, (A,B)=(1,0) is a literal degenerate counterexample since U₄=1. None of the positive proof needs a choice about indexing n=0, for which τ(n) is undefined.
+
+**Exact prior separation:** Conjecture A (polynomials) follows directly from Joaquim Cera Da Conceição, [Primitive Divisors of Lucas Sequences in Polynomial Rings, arXiv:2410.04957v2](https://arxiv.org/html/2410.04957), March 13, 2025, Theorem 4, §3. In characteristic zero, for a coprime nontrivial polynomial parameter pair P=f,Q=−g, every index d≥2 except possibly one of {2,3,4,6} has a nonconstant primitive irreducible divisor. Hence there are at least τ(n)−2 via divisibility, exactly the polynomial question. This theorem predates the post and is not counted. The paper explicitly confirms that the exceptional parameter conditions are mutually exclusive.
+
+## Conjecture B proof
+
+Let α,β be the roots of x²−Ax−B. They are distinct real algebraic integers, α>0>β, with α+β=A, αβ=−B, and |α|>|β|. The Binet formula gives U_n=(αⁿ−βⁿ)/(α−β). For d|n the quotient U_n/U_d=Σ_{j=0}^{n/d−1}α^{d(n/d−1−j)}β^{dj} is a symmetric algebraic integer in α,β (and thus a rational integer, by the fundamental theorem of symmetric polynomials, or conjugation). So U_d|U_n.
+
+[Carmichael's real Lucas primitive-divisor theorem, in Yabuta (2001), Theorem 1](https://www.fq.math.ca/Scanned/39-5/yabuta.pdf), with L=A and M=−B, supplies a prime dividing U_d but no earlier positive-index term for every d≠1,2,6, except d=12 when (L,M)=(1,−1). That rank-12 case is precisely (A,B)=(1,1), expressly excluded by the question. The theorem here uses *first occurrence* and does not require coprimality to the discriminant, which suits counting distinct primes. The proof only uses this exact real-root theorem, not the weaker n>30 statement of Bilu–Hanrot–Voutier.
+
+Pick one such distinct first-occurrence prime at every d|n outside {1,2,6}. These divide U_n. If 6∤n, there are already at least τ(n)−2. If 6|n and A≥2, any prime of U₂=A has first occurrence at 2, so adds the one more needed.
+
+The only remaining case is 6|n and A=1,B>1. Then
+U₃=B+1, U₄=2B+1, U₅=B²+3B+1, U₆=(B+1)(3B+1).
+If 3B+1 has an odd prime r, then r≠3; reducing B≡−1/3 modulo r gives U₃≡2/3, U₄≡1/3, U₅≡1/9. Also U₁=U₂=1. Thus r occurs first at 6 and supplies one additional distinct prime.
+If 3B+1 has no odd prime, it equals 2^a. Reduction mod 3 forces a even, and B>1 forces a≥4. Then U₃=B+1=2(2^{a−1}+1)/3, with the quotient odd and greater than 1. So U₃ has two distinct first-occurrence primes, since U₁=U₂=1. As 3|n, use both at d=3, supplying one extra without any duplication at any other d. In all cases ω(U_n)≥τ(n)−2. The constant loss 2 is sharp: A=1,B=2,n=6 gives U₆=21 with two distinct primes and τ(6)=4. The compensation case is real, not redundant: A=1,B=5 gives U₃=6,U₆=96, so rank 6 lacks a first-occurrence prime but the final count is still sharp at n=6.
+
+## Priority
+
+The directly opened canonical MO primary currently displays no answers. The only extant relevant exchange is John C's special example (A,B)=(1,2) and Fedor Petrov's suggestion that this special case follows from Zsigmondy, not an all-parameter result. Searches by exact question ID/title and by τ(n)−2/Carmichael/positive Lucas first-occurrence bound found no earlier statement of Conjecture B's exact all-positive scope. The related later MO511759, by the same author, seeks a different stronger almost-all bound; it mentions τ(n)−2 as a natural heuristic for divisibility sequences, not an existing proof. [Riasat arXiv:2611.20650](https://arxiv.org/abs/2611.20650) studies multiplicities and conditional density for simple primitive divisors, not this exception-compensated bound. The old real primitive theorem is indispensable and explicitly credited; the nonprimitive rank-6 compensation handles the remaining genuinely nonautomatic case. One count at most for B; A is exact prior.

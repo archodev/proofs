@@ -1,0 +1,96 @@
+ordinal	title	primary URL	relative file	status
+101	Explicit generating-function coefficients for separable derangements	https://arxiv.org/html/2602.16355v4#S4	results/101-explicit-generating-function-coefficients-for-separable-derangements.md	verified
+102	The edge multiset dimension of the six-cube is 15	https://arxiv.org/html/2608.09983v1#S10	results/102-the-edge-multiset-dimension-of-the-six-cube-is-15.md	verified
+103	A five-vertex chordal graph with nonreal graphical cycle roots	https://arxiv.org/html/2602.02046v1#S6	results/103-a-five-vertex-chordal-graph-with-nonreal-graphical-cycle-roots.md	alias-of-001
+104	Equality criterion for restricted graphical Stirling numbers	https://arxiv.org/html/2602.02046v1#S6	results/104-equality-criterion-for-restricted-graphical-stirling-numbers.md	verified
+105	A 316-point counterexample to the strong spatial projection conjecture	https://arxiv.org/html/2610.38864v1#S2	results/105-a-316-point-counterexample-to-the-strong-spatial-projection-conjecture.md	verified
+107	Ordinary subtraction Nim reverse-mex characterization is false	https://arxiv.org/html/2605.14321v1	results/107-ordinary-subtraction-nim-reverse-mex-characterization-is-false.md	verified
+108	Three revised one-pass subtraction Nim variants	https://github.com/google-deepmind/formal-conjectures/pull/8497/files	results/108-three-revised-one-pass-subtraction-nim-variants.md	verified
+111	Chromatic noncommutative symmetric functions reconstruct oriented paths	https://arxiv.org/html/2606.03436v3#S4	results/111-chromatic-noncommutative-symmetric-functions-reconstruct-oriented-paths.md	alias-of-012
+112	Distinguishability of bounded-jump 123-avoiding transfer states	https://arxiv.org/html/2610.02526v1#S9.SS1	results/112-distinguishability-of-bounded-jump-123-avoiding-transfer-states.md	verified
+113	Finite-state enumeration with bounded jumps and any fixed forbidden pattern	https://arxiv.org/html/2610.02526v1#S9.SS2	results/113-finite-state-enumeration-with-bounded-jumps-and-any-fixed-forbidden-pattern.md	verified
+114	Sharp growth gap for bounded-jump 123-avoiding permutations	https://arxiv.org/html/2610.02526v1#S9.SS4	results/114-sharp-growth-gap-for-bounded-jump-123-avoiding-permutations.md	verified
+115	Local multiset dimension of overlapping-cycle bicyclic graphs	https://arxiv.org/html/2607.10311v1#S7	results/115-local-multiset-dimension-of-overlapping-cycle-bicyclic-graphs.md	verified
+116	First occurrence and persistence of the boundary between partition-graph dimension layers	https://arxiv.org/html/2603.23228v1#S5	results/116-first-occurrence-and-persistence-of-the-boundary-between-partition-graph-dime.md	verified
+117	Sharp maximum dimension jump across partition-graph edges	https://arxiv.org/html/2603.29988v1#S8	results/117-sharp-maximum-dimension-jump-across-partition-graph-edges.md	verified
+118	Au Example III coefficient-sequence Hilbert series	https://arxiv.org/html/2602.08721v4#S3	results/118-au-example-iii-coefficient-sequence-hilbert-series.md	verified
+119	Sharp concentration-radius order of partition-graph degree maximizers	https://arxiv.org/html/2603.22546v1#S5	results/119-sharp-concentration-radius-order-of-partition-graph-degree-maximizers.md	verified
+120	Unbounded conflict degree in fully linked witnessing quartet systems	https://arxiv.org/html/2606.06905v1#S7	results/120-unbounded-conflict-degree-in-fully-linked-witnessing-quartet-systems.md	verified
+121	Exact global endpoint transition for odd Emmerich configurations	https://arxiv.org/html/2603.28179v2#A1	results/121-exact-global-endpoint-transition-for-odd-emmerich-configurations.md	verified
+122	Even two-interior-branch threshold and finite-size asymptotic	https://arxiv.org/html/2603.28179v2#A2	results/122-even-two-interior-branch-threshold-and-finite-size-asymptotic.md	verified
+123	Bounded semidyadic packing of quartet witnesses	https://arxiv.org/html/2606.06905v1#S7	results/123-bounded-semidyadic-packing-of-quartet-witnesses.md	verified
+124	Au Example IV seven rational Hilbert series	https://arxiv.org/html/2602.08721v4#S3	results/124-au-example-iv-seven-rational-hilbert-series.md	verified
+125	Distance rigidity of finite labeled trees	https://arxiv.org/html/2604.18400v1#S4	results/125-distance-rigidity-of-finite-labeled-trees.md	verified
+126	Ample prism complexes collapse onto any prism	https://arxiv.org/html/2607.04014v1	results/126-ample-prism-complexes-collapse-onto-any-prism.md	alias-of-030
+127	Maximal compatibility for disklike transfer systems on finite groups	https://arxiv.org/html/2604.00335v1	results/127-maximal-compatibility-for-disklike-transfer-systems-on-finite-groups.md	verified
+128	Au Example X coefficient Hilbert series in all five parameters	https://arxiv.org/html/2602.08721v4#S4	results/128-au-example-x-coefficient-hilbert-series-in-all-five-parameters.md	verified
+129	Antisymmetric Floquet-isospectral potentials and origin multiplicity	https://arxiv.org/html/2602.08304v1	results/129-antisymmetric-floquet-isospectral-potentials-and-origin-multiplicity.md	verified
+130	Exactly 16 distance-three points in Pythagorean lattice walks	https://arxiv.org/html/2605.20831v2	results/130-exactly-16-distance-three-points-in-pythagorean-lattice-walks.md	verified
+131	Two distinct singular orbits at even Floquet period 20	https://arxiv.org/html/2602.08304v1	results/131-two-distinct-singular-orbits-at-even-floquet-period-20.md	verified
+132	Hardness of minimum induced and isometric abelian Cayley host order	https://arxiv.org/html/2609.01486v2#S11	results/132-hardness-of-minimum-induced-and-isometric-abelian-cayley-host-order.md	verified
+133	The sharp odd-girth spectral constant for regular graphs is π²	https://arxiv.org/html/2610.05172v1#S6	results/133-the-sharp-odd-girth-spectral-constant-for-regular-graphs-is-2.md	verified
+134	Co-chordal minimally tough graphs of co-diameter two	https://arxiv.org/html/2603.05100v1#S8	results/134-co-chordal-minimally-tough-graphs-of-co-diameter-two.md	verified
+135	Polynomial degree bound under weak local topological-clique exclusions	https://arxiv.org/html/2611.33694v1#S7	results/135-polynomial-degree-bound-under-weak-local-topological-clique-exclusions.md	verified
+136	Spectral-algebraic locations of positive interior S_k jumps	https://arxiv.org/html/2611.29223v1#S7.SS3	results/136-spectral-algebraic-locations-of-positive-interior-s-k-jumps.md	verified
+137	Inversion graphs determine cycle type in Av(3421,4312)	https://arxiv.org/html/2611.33575v1#S8	results/137-inversion-graphs-determine-cycle-type-in-av-3421-4312.md	verified
+138	A new nonterminal S₃ jump at the cubic root θ₂	https://arxiv.org/html/2611.29223v1#S7.SS1	results/138-a-new-nonterminal-s3-jump-at-the-cubic-root-2.md	verified
+139	Three-color majority game on generalized caterpillars	https://arxiv.org/html/2609.37796v1#S9	results/139-three-color-majority-game-on-generalized-caterpillars.md	verified
+140	Sun C4.3 full shifted-minus-one Legendre determinants	https://arxiv.org/html/2405.03626v8#S4	results/140-sun-c4-3-full-shifted-minus-one-legendre-determinants.md	verified
+141	Sun C4.4 truncated shifted-minus-one determinant	https://arxiv.org/html/2405.03626v8#S4	results/141-sun-c4-4-truncated-shifted-minus-one-determinant.md	verified
+142	The 2:1 three-color majority game on every finite tree	https://arxiv.org/html/2609.37796v1#S9	results/142-the-2-1-three-color-majority-game-on-every-finite-tree.md	verified
+143	Moving-radius Catalan proportions and Brownian excursion	https://arxiv.org/html/2610.02526v1#S9.SS4	results/143-moving-radius-catalan-proportions-and-brownian-excursion.md	verified
+144	Sun C4.5 full shifted-plus-one Legendre determinants	https://arxiv.org/html/2405.03626v8#S4	results/144-sun-c4-5-full-shifted-plus-one-legendre-determinants.md	verified
+145	Filled planar bodies attaining the signed perimeter bound	https://arxiv.org/html/2611.31045v1#S7	results/145-filled-planar-bodies-attaining-the-signed-perimeter-bound.md	verified
+146	Sun C4.6 truncated shifted-plus-one Legendre determinants	https://arxiv.org/html/2405.03626v8#S4	results/146-sun-c4-6-truncated-shifted-plus-one-legendre-determinants.md	verified
+147	Strictly positive signed equilibrium on the 2:1 ellipse	https://arxiv.org/html/2611.31045v1#S7	results/147-strictly-positive-signed-equilibrium-on-the-2-1-ellipse.md	verified
+148	Representation-sensitive forced-symmetric Hendrickson theorem	https://arxiv.org/html/2611.32559v1#S4.SS3	results/148-representation-sensitive-forced-symmetric-hendrickson-theorem.md	verified
+149	Sun C4.7 and C4.8(ii) shifted-difference Legendre determinants	https://arxiv.org/html/2405.03626v8#S4	results/149-sun-c4-7-and-c4-8-ii-shifted-difference-legendre-determinants.md	verified
+150	Strict signed-versus-probability gap on the 5:1 ellipse	https://arxiv.org/html/2611.31045v1#S5.SS4	results/150-strict-signed-versus-probability-gap-on-the-5-1-ellipse.md	verified
+151	Negative signed equilibrium does not exclude probability-optimal support	https://arxiv.org/html/2611.31045v1#S7	results/151-negative-signed-equilibrium-does-not-exclude-probability-optimal-support.md	verified
+152	Degree-cost optimization is strongly NP-hard on complete hosts	https://arxiv.org/html/2011.09932v1#S1	results/152-degree-cost-optimization-is-strongly-np-hard-on-complete-hosts.md	verified
+153	Uniform optimal-order bound for the UNI graph coupon collector	https://arxiv.org/html/2611.11345v1#S5	results/153-uniform-optimal-order-bound-for-the-uni-graph-coupon-collector.md	verified
+154	Signed distance equilibrium on the hollow square	https://arxiv.org/html/2611.31045v1#S7	results/154-signed-distance-equilibrium-on-the-hollow-square.md	verified
+155	Sun C4.9 opposite-end truncation of shifted differences	https://arxiv.org/html/2405.03626v8#S4	results/155-sun-c4-9-opposite-end-truncation-of-shifted-differences.md	verified
+156	Sun C5.1 remaining totient and square clauses	https://arxiv.org/html/2405.03626v8#S5	results/156-sun-c5-1-remaining-totient-and-square-clauses.md	verified
+157	A Jacobi determinant counterexample at N=5469	https://arxiv.org/html/2405.03626v8#S5	results/157-a-jacobi-determinant-counterexample-at-n-5469.md	verified
+158	Exact convex Heilbronn constant for seven points in a unit square	https://arxiv.org/html/2611.33233v1#S5	results/158-exact-convex-heilbronn-constant-for-seven-points-in-a-unit-square.md	verified
+159	Two support arcs and four positive edge jumps for probability equilibrium	https://arxiv.org/html/2611.31045v1#S7	results/159-two-support-arcs-and-four-positive-edge-jumps-for-probability-equilibrium.md	verified
+160	Sun C3.3 second truncation of unshifted Legendre determinants	https://arxiv.org/html/2405.03626v8#S3	results/160-sun-c3-3-second-truncation-of-unshifted-legendre-determinants.md	verified
+161	Complete bipartite components uniquely maximize the UNI coupon cover time	https://arxiv.org/html/2611.11345v1#S4	results/161-complete-bipartite-components-uniquely-maximize-the-uni-coupon-cover-time.md	verified
+162	The printed Sun C3.9 determinant fails at p=7	https://arxiv.org/html/2405.03626v8#S3	results/162-the-printed-sun-c3-9-determinant-fails-at-p-7.md	verified
+163	First zero of signed ellipse equilibrium as the ellipse flattens	https://arxiv.org/html/2611.31045v1#S7	results/163-first-zero-of-signed-ellipse-equilibrium-as-the-ellipse-flattens.md	verified
+164	Negative-parameter Hall–Littlewood Schur positivity fails	https://arxiv.org/html/2610.41155v1#S1.SS3	results/164-negative-parameter-halllittlewood-schur-positivity-fails.md	verified
+165	Strict positivity gap on the Larcher–Schmid–Wolf ellipsoid	https://arxiv.org/html/2611.31045v1#S6	results/165-strict-positivity-gap-on-the-larcherschmidwolf-ellipsoid.md	verified
+166	Sun C3.5 second-harmonic identity	https://arxiv.org/html/2603.29973v3#S3	results/166-sun-c3-5-second-harmonic-identity.md	verified
+168	Guillera–Sun first-harmonic ζ(5) evaluation	https://arxiv.org/html/2603.29973v3#S3	results/168-guillerasun-first-harmonic-5-evaluation.md	verified
+169	First signed-equilibrium sign change in both spheroid directions	https://arxiv.org/html/2611.31045v1#S7	results/169-first-signed-equilibrium-sign-change-in-both-spheroid-directions.md	verified
+170	Thin-ellipse tip profile and minimum signed-density asymptotic	https://arxiv.org/html/2611.31045v1#S7	results/170-thin-ellipse-tip-profile-and-minimum-signed-density-asymptotic.md	verified
+171	Sun's weighted Zeilberger identity evaluates to 3ζ(3)	https://arxiv.org/html/2603.29973v3#S3	results/171-sun-s-weighted-zeilberger-identity-evaluates-to-3-3.md	verified
+172	Weighted-bond Schur log-concavity fails on stars	https://arxiv.org/html/2608.08692v2#S7	results/172-weighted-bond-schur-log-concavity-fails-on-stars.md	verified
+173	Uniform strict all-n circumscribed improvement in Popov's problem	https://arxiv.org/html/2611.27403v1#S9	results/173-uniform-strict-all-n-circumscribed-improvement-in-popov-s-problem.md	verified
+174	Exact global aspect-ratio threshold for signed ellipse equality	https://arxiv.org/html/2611.31045v1#S7	results/174-exact-global-aspect-ratio-threshold-for-signed-ellipse-equality.md	verified
+175	All-color elementary positivity in the weighted bond poset	https://arxiv.org/html/2608.08692v2#S6	results/175-all-color-elementary-positivity-in-the-weighted-bond-poset.md	verified
+176	Upper half of the Lévy–Chouikha cyclic polygon pseudo-area conjecture	https://arxiv.org/html/2609.00963v1#S1	results/176-upper-half-of-the-levychouikha-cyclic-polygon-pseudo-area-conjecture.md	verified
+177	The widest quadrilateral in a diameter-one disk	https://www.impan.pl/shop/en/publication/transaction/download/product/92128	results/177-the-widest-quadrilateral-in-a-diameter-one-disk.md	verified
+178	Certified free-boundary spectral method for symmetric analytic ovals	https://arxiv.org/html/2611.31045v1#S7	results/178-certified-free-boundary-spectral-method-for-symmetric-analytic-ovals.md	verified
+179	The widest hexagon in a diameter-one disk	https://www.impan.pl/shop/en/publication/transaction/download/product/92128	results/179-the-widest-hexagon-in-a-diameter-one-disk.md	verified
+180	Regularity versus diameter of polygons circumscribed about a disk	https://www.impan.pl/shop/en/publication/transaction/download/product/92128	results/180-regularity-versus-diameter-of-polygons-circumscribed-about-a-disk.md	verified
+181	Sharp side length for a prescribed-orientation inscribed square	https://www.impan.pl/shop/en/publication/transaction/download/product/92128	results/181-sharp-side-length-for-a-prescribed-orientation-inscribed-square.md	verified
+182	Improved width guarantee for 2d-vertex centrally symmetric polytopes	https://www.impan.pl/shop/en/publication/transaction/download/product/92128	results/182-improved-width-guarantee-for-2d-vertex-centrally-symmetric-polytopes.md	verified
+183	Neither the disk nor quarter-disk locally maximizes area among reduced bodies	https://arxiv.org/html/2606.28612v1#S7	results/183-neither-the-disk-nor-quarter-disk-locally-maximizes-area-among-reduced-bodies.md	verified
+184	Sun C5.4 exact three-derivative evaluation	https://arxiv.org/html/2603.29973v3#S5	results/184-sun-c5-4-exact-three-derivative-evaluation.md	verified
+185	A fixed-shape counterfamily to strong Schur log-concavity	https://arxiv.org/html/2509.22648v1#S1	results/185-a-fixed-shape-counterfamily-to-strong-schur-log-concavity.md	verified
+186	Reduced planar bodies fit in a boundary-centered disk of radius their width	https://doi.org/10.1007/s00013-003-4618-z	results/186-reduced-planar-bodies-fit-in-a-boundary-centered-disk-of-radius-their-width.md	verified
+187	Sun C5.6 exact 4096 three-derivative evaluation	https://arxiv.org/html/2603.29973v3#S5	results/187-sun-c5-6-exact-4096-three-derivative-evaluation.md	verified
+188	Sun C5.3 exact intended three-derivative evaluation	https://arxiv.org/html/2603.29973v3#S5	results/188-sun-c5-3-exact-intended-three-derivative-evaluation.md	verified
+189	Reduced hyperbolic pentagons can exceed the regular perimeter	https://arxiv.org/html/2410.03666v2#S4	results/189-reduced-hyperbolic-pentagons-can-exceed-the-regular-perimeter.md	verified
+190	Sun C5.7 exact Catalan three-derivative evaluation	https://arxiv.org/html/2603.29973v3#S5	results/190-sun-c5-7-exact-catalan-three-derivative-evaluation.md	verified
+191	Regular odd hyperbolic polygons minimize circumradius at fixed width	https://arxiv.org/html/2410.03666v2#S4	results/191-regular-odd-hyperbolic-polygons-minimize-circumradius-at-fixed-width.md	verified
+192	Sun C5.8 exact Catalan three-derivative evaluation	https://arxiv.org/html/2603.29973v3#S5	results/192-sun-c5-8-exact-catalan-three-derivative-evaluation.md	verified
+193	Sun C5.9 exact Catalan three-derivative evaluation	https://arxiv.org/html/2603.29973v3#S5	results/193-sun-c5-9-exact-catalan-three-derivative-evaluation.md	verified
+194	Sun C5.11 exact three-derivative evaluation	https://arxiv.org/html/2603.29973v3#S5	results/194-sun-c5-11-exact-three-derivative-evaluation.md	verified
+195	Reduced hyperbolic pentagons can have smaller perimeter than the regular one	https://arxiv.org/html/2401.07831v2#S5	results/195-reduced-hyperbolic-pentagons-can-have-smaller-perimeter-than-the-regular-one.md	verified
+196	Sun C5.10 exact alternating derivative triple	https://arxiv.org/html/2603.29973v3#S5	results/196-sun-c5-10-exact-alternating-derivative-triple.md	verified
+197	Map-representative Euclidean MST is NP-hard with two choices per region	https://cccg-wads-2025.eecs.yorku.ca/CCCG_2025_Open_Problems.pdf	results/197-map-representative-euclidean-mst-is-np-hard-with-two-choices-per-region.md	verified
+198	Sun C5.12 exact alternating derivatives	https://arxiv.org/html/2603.29973v3#S5	results/198-sun-c5-12-exact-alternating-derivatives.md	verified
+199	Boundary-centered radius-equals-thickness containment on spheres	https://arxiv.org/pdf/2012.13652v3	results/199-boundary-centered-radius-equals-thickness-containment-on-spheres.md	verified

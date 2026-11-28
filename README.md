@@ -2,6 +2,8 @@
 
 **11 published projects:** 8 resolved here and 3 Lean formalizations based on earlier results. The status on each entry describes the exact claim it covers. Every project links to its proof and replay instructions.
 
+The [November 2026 proof sprint archive](sprint/2026-11/README.md) contains 402 checkpoint entries, including six alternate records (396 nonduplicate entries). The archive describes the scope and verification status of each writeup.
+
 ## Results resolved here
 
 These proofs or disproofs resolve the stated claim or case. Earlier ingredients and constructions are credited where used. Entries are oldest first; ages measure time from the earliest formulation we located to the result, not necessarily how long a problem stayed open.

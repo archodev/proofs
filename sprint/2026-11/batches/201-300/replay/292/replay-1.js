@@ -1,0 +1,34 @@
+function selected(lines,omit=[]) {
+const n=lines.length, names=[],I=new Map();
+for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){I.set(i*n+j,names.length);names.push([i,j])}
+const id=(i,j)=>I.get(Math.min(i,j)*n+Math.max(i,j));
+let M=Array.from({length:names.length},()=>[]),un=new Set(omit);
+let order=[], hit=new Map();
+for(let i=0;i<n;i++){
+ let arr=[];
+ for(let j=0;j<n;j++)if(i!==j){
+   let q=lines[i][0]-lines[j][0],p=lines[j][1]-lines[i][1];if(q<0){p=-p;q=-q}if(q===0)return null;
+   arr.push([p,q,id(i,j),j]);
+ }
+ arr.sort((a,b)=>a[0]*b[1]-b[0]*a[1]);if(arr.some((a,k)=>k&&a[0]*arr[k-1][1]===a[1]*arr[k-1][0]))return null;
+ let a=-1;
+ for(let [, ,j] of arr){
+   if(un.has(j)) {if(a>=0){if(hit.has(j))return null;hit.set(j,i)}continue}
+   if(a>=0){M[a].push(j);M[j].push(a);a=-1}else a=j;
+ }
+ if(a>=0)return null;
+ order.push(arr.map(a=>a[3]));
+}
+let S=new Set(names.keys());for(let i of un)S.delete(i);
+let cycles=[];while(S.size){
+   let u=S.values().next().value,prev=-1,cyc=[];
+   do {if(M[u].length!==2)return null;S.delete(u);cyc.push(u);let a=M[u].find(z=>z!==prev);prev=u;u=a} while(S.has(u));
+   cycles.push(cyc);
+}
+return {cycles,order,hit:[...hit],names};
+}
+const a=selected([-74,-53,73,-107,-35,-84,119].map((b,i)=>[i,b]),[0,3,8]);
+const b=selected([73571,76892,89713,82242,70570,53203,98578,7479,25968,24395,54938].map((b,i)=>[i,b]));
+if(a?.cycles.length!==1||a.cycles[0].length!==18||a.hit.length!==0)throw Error("seven");
+if(b?.cycles.length!==1||b.cycles[0].length!==55)throw Error("eleven");
+console.log(a.cycles,b.cycles);
